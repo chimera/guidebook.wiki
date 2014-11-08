@@ -2,7 +2,7 @@ Welcome to the guidebook wiki!
 
 ## Membership
 
-- [Becoming a member](join)
+- [[Becoming a member|Become-a-member]]
 - [Member directory](membership-directory)
 - [Membership Agreement](agreement)
 
