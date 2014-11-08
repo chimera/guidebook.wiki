@@ -1,0 +1,1 @@
+Here is a link to our [membership agreement and waiver](https://docs.google.com/document/d/1HLFmj0rFuK1uI5WViTvqVvMNKwryNCidUBK0wHjH_g8/edit)
