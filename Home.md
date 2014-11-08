@@ -3,13 +3,13 @@ Welcome to the guidebook wiki!
 ## Membership
 
 - [[Becoming a member|Become-a-member]]
-- [Member directory](membership-directory)
-- [Membership Agreement](agreement)
+- [[Member directory|Membership-Directory]]
+- [[Membership Agreement|Membership-Agreement]]
 
 ## Space
 
-- [List of tools and equipment](inventory)
-- [Wishlist](wishlist)
+- [[List of tools and equipment|Tools-and-Equipment]]
+- [[Wishlist|Wishlist]]
 - [How to get trained on equipment](training)
 
 ## Events, Classes and Meetups
