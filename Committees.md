@@ -9,6 +9,7 @@ Chimera has a select group of member-run committees that are voted on by our boa
 - Fixing or alerting the board when equipment needs repair.
 - Determining equipment and supply purchasing needs.
 - Being available to be contacted if/when something breaks/equipment runs out/etc…
+- Planning and hosting events, classes and meetups.
 - Set the vision for future growth and development in the area.
 
 ## Committees at Chimera
