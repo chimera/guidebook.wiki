@@ -20,6 +20,7 @@ Welcome to the guidebook wiki!
 
 ## About Chimera
 
+- [[Membership Committees|Membership-Committees]]
 - [[History|History]]
 - [[Board and leadership|Leadership]]
 - [[Contact Chimera|contact]]
