@@ -18,6 +18,10 @@ Welcome to the guidebook wiki!
 - [Calendar of events](http://chimeraarts.org/calendar/)
 - [[Learn how to teach at Chimera|teaching]]
 
+## Get Involved
+
+- [Slack](https://chimera-art-space.slack.com/) - Our chatroom (public, but an invite is required, [ask us for an invite](info@chimeraarts.org)).
+
 ## About Chimera
 
 - [[Membership Committees|Membership-Committees]]
