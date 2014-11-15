@@ -24,7 +24,7 @@ Welcome to the guidebook wiki!
 
 ## About Chimera
 
-- [[Membership Committees|Membership-Committees]]
+- [[Committees|Committees]]
 - [[History|History]]
 - [[Board and leadership|Leadership]]
 - [[Contact Chimera|contact]]
