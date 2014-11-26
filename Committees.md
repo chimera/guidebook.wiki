@@ -2,15 +2,21 @@
 
 ## About Committees
 
-Chimera has a select group of member-run committees that are voted on by our board that oversee the operations, policies and maintenance of our facilities and equipment. Roles include:
+Chimera has a select group of member-run committees that are voted on by our board which oversee the operations, policies and maintenance of our facilities and equipment.
+Expectations include:
 
-- Creating safety and basic use policies.
+- Attend scheduled monthly committee meetings.
+- Perform agreed upon tasks as decided in committee meetings.
+- Report progress of tasks as requested.
+- Continuously updating safety and basic use policies.
 - Training members on equipment. 
 - Fixing or alerting the board when equipment needs repair.
 - Determining equipment and supply purchasing needs.
-- Being available to be contacted if/when something breaks/equipment runs out/etc…
+- Have time available if/when something breaks/supplies runs out/etc…
 - Planning and hosting events, classes and meetups.
 - Set the vision for future growth and development in the area.
+- Recording minutes of meetings and email them to the board.
+- Members are expected to attend all meetings, but there are legitimate reasons for missing a meeting. There is an expectation that if it is necessary for a committee member to miss a meeting that the member would communicate this with other members.
 
 ## How Committees Work
 
