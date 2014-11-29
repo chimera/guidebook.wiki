@@ -1,1 +1,1 @@
-Want to contribute to this guide? Just [send us your github username](mailto:info@chimeraarts.org) or create a issue on the bugtracker asking for access.
+Want to contribute to this guide? Just [send us your github username](mailto:info@chimeraarts.org) or create an issue on the bugtracker asking for access.
