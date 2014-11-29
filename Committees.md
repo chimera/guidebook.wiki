@@ -33,7 +33,7 @@ Expectations include:
 
 ## Our Committees
 
-- **[[Fabrication Committee|Fabrication-Committee]]:** Oversees 3D printing, laser cutting, machining and other light/heavy fabrication tools and areas.
+- **[[Fabrication Committee|Fabrication-Committee]]:** fabrication@chimeraarts.org - Oversees 3D printing, laser cutting, machining and other light/heavy fabrication tools and areas.
 - **Co-Working Committee:** Oversees co-working areas like WIFI, work tables/chairs, offices supplies, printers and other business supplies in the space.
 - **Jewelry Committee:** Coming soon
 - **Education Committee:** Coming soon
