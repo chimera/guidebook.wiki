@@ -21,6 +21,7 @@ Welcome to the guidebook wiki!
 ## Get Involved
 
 - [Slack](https://chimera-art-space.slack.com/) - Our chatroom (public, but an invite is required, [ask us for an invite](info@chimeraarts.org)).
+- [Facebook Group](https://www.facebook.com/groups/chimera.art.space/) - Active place for sharing and discussion.
 
 ## About Chimera
 
