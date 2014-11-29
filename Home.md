@@ -1,4 +1,4 @@
-Welcome to the guidebook wiki!
+Welcome to Chimera's official wiki!
 
 ## Membership
 
