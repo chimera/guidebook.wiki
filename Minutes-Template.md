@@ -3,6 +3,7 @@ Below is the template that should be used when recording minutes from a [[Commit
 > ### Nov. 10, 2014
 > 
 > **Time**: 4-6pm
+> 
 > **Attendees**: Firstname Lastname, Firstname Lastname...
 > 
 > **Minutes**:
