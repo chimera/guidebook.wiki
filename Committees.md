@@ -15,7 +15,7 @@ Expectations include:
 - Have time available if/when something breaks/supplies runs out/etc…
 - Planning and hosting events, classes and meetups.
 - Set the vision for future growth and development in the area.
-- Recording minutes of meetings and email them to the board.
+- [[Recording minutes of meetings|Minutes-Template]], record them in the Wiki and email them to the board.
 - Members are expected to attend all meetings, but there are legitimate reasons for missing a meeting. There is an expectation that if it is necessary for a committee member to miss a meeting that the member would communicate this with other members.
 
 ## How Committees Work
