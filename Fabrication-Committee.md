@@ -14,3 +14,7 @@ Oversees 3D printing, laser cutting, machining and other light/heavy fabrication
 - Bruce Shapiro
 - Dan Isdell
 - Whitney Potter
+
+## Contact
+
+To contact the Fabrication Committee, either contact one of the members above directly or email them at fabrication@chimeraarts.org.
