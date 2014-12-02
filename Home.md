@@ -20,6 +20,7 @@ Welcome to Chimera's official wiki!
 
 ## Get Involved
 
+- [[Donate to Chimera!|Donate]]
 - [Slack](https://chimera-art-space.slack.com/) - Our chatroom (public, but an invite is required, [ask us for an invite](info@chimeraarts.org)).
 - [Facebook Group](https://www.facebook.com/groups/chimera.art.space/) - Active place for sharing and discussion.
 
