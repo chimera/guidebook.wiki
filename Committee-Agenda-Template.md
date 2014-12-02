@@ -7,6 +7,8 @@ This is the template to use when running committee meetings. For each meeting:
 > 
 > **Date/time:** Jan 1 2015, 6pm
 > 
+> **Agenda:**
+> 
 > - Announcements and welcome (10 minutes)
 > - Old news (30 minutes)
 >   - List of brief descriptions of previously discussed topics
