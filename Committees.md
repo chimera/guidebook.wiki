@@ -2,7 +2,7 @@
 
 ## About Committees
 
-Chimera has a select group of member-run committees that are voted on by our board which oversee the operations, policies and maintenance of our facilities and equipment.
+Chimera has a select group of member-run committees that are elected by our executive director which oversee the operations, policies and maintenance of our facilities and equipment.
 Expectations include:
 
 - Discuss and announce the [[committee agenda|Committee-Agenda-Template]]
