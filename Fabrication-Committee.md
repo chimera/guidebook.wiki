@@ -17,8 +17,8 @@ View the [[Fabrication Committee Minutes|Fabrication-Committee-Minutes]].
 - Andy Cohen
 - Bruce Shapiro
 - Dan Isdell
-- Whitney Potter
 - Randy Hall
+- Whitney Potter
 
 ## Contact
 
