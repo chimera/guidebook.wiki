@@ -23,14 +23,16 @@ Expectations include:
 
 ### Election of Committee Members
 
-- Committee officers are elected by the board.
+- Committee officers are elected by the executive director.
 
-### Policy/Usage Proposals
+### Legal/Financial Proposals
 
-- Committees meet and discuss topics related to their area(s).
-  - They discuss topics and come to a group consensus on the best solution.
-  - The proposal is sent to the board for review.
-  - Once the board reviews the proposals, it votes and whatever is decided upon becomes the new policies at Chimera.
+If the committee discusses anything related to legal or financial topics that needs approval of the board, here is the process:
+
+1. Committees meet and discuss topics related to their area(s).
+2. The committee discuss topics and come to a group consensus on the best solution.
+3. The proposal is sent to the board for review.
+4. The board reviews and vote on the proposals.
 
 ## Committee Resources
 
