@@ -26,6 +26,7 @@ Welcome to Chimera's official wiki!
 ## About Chimera
 
 - [[Committees|Committees]]
+  - [[Fabrication Committee|Fabrication-Committee]]
 - [[History|History]]
 - [[Board and leadership|Leadership]]
 - [[Contact Chimera|contact]]
