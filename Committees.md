@@ -31,7 +31,7 @@ If the committee discusses anything related to legal or financial topics that ne
 
 1. Committees meet and discuss topics related to their area(s) and comes to a group consensus on the topic.
 2. The proposal is sent to the board for review.
-3. The board reviews and vote on the proposals.
+3. The board reviews and votes on the proposals.
 
 ## Committee Resources
 
