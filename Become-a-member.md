@@ -12,6 +12,7 @@ The process of becoming a Chimera member is pretty straight forward:
 3. We will contact you within 24hrs (usually faster) and setup a time for an orientation.
 4. During the orientation, we will let you know about the space, describe your responsibilities as a member and have you sign our [[member agreement and waiver|Membership-Agreement]].
 5. We will give you an RFID access card which you can use to access the space.
+6. You will be billed monthly on the day that you signed up. If you need to change your card, [[contact us|Contact]].
 
 If you want to host a meetup or get trained on certain equipment, please let us know during the orientation so we can get you setup.
 
