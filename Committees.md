@@ -5,7 +5,7 @@
 Chimera has a select group of member-run committees that are voted on by our board which oversee the operations, policies and maintenance of our facilities and equipment.
 Expectations include:
 
-- Discuss and announce [[Committee agenda|Committee-Agenda-Template]]
+- Discuss and announce the [[committee agenda|Committee-Agenda-Template]]
 - Attend scheduled monthly committee meetings.
 - Perform agreed upon tasks as decided in committee meetings.
 - Report progress of tasks as requested.
