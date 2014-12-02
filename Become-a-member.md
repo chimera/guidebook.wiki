@@ -1,7 +1,7 @@
 ## Membership Plans
 
-- [General Member](https://chimera.memberful.com/orders/new?plan=1912) ($45/month) - The most common option. Gives you access to the space, ability to create your own meetups and more (see "Member Privileges" below
-- [Supporting Member](https://chimera.memberful.com/checkout?plan=1962) ($20/month) - If you want to support us but don't plan on using the space, this is the plan for you. Supporting members get discounts on classes but no access cards.
+- **[General Member](https://chimera.memberful.com/orders/new?plan=1912)** ($45/month) - The most common option. Gives you access to the space, ability to create your own meetups and more (see "Member Privileges" below
+- **[Supporting Member](https://chimera.memberful.com/checkout?plan=1962)** ($20/month) - If you want to support us but don't plan on using the space, this is the plan for you. Supporting members get discounts on classes but no access cards.
 
 ## How Joining Works
 
