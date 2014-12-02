@@ -8,7 +8,7 @@
 
 **Money burning a hole through your pocket?** Chimera is always happy to receive cash donations!
 
-Please go here to donate to Chimera!
+Please [[contact us|Contact]] to donate to Chimera!
 
 Your cash donation will go to helping us pay for rent and utilities, purchase equipment and supplies and put on events, meetups and classes!
 
