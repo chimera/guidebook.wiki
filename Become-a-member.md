@@ -1,3 +1,5 @@
+![the space](http://cl.ly/Yr5n/portable-pano.jpg)
+
 ## Membership Plans
 
 - **[General Member](https://chimera.memberful.com/orders/new?plan=1912)** ($45/month) - The most common option. Gives you access to the space, ability to create your own meetups and more (see "Member Privileges" below)
