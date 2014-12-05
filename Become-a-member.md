@@ -43,7 +43,7 @@ At this time, we don’t require any membership commitment though we ask you to 
 
 You can cancel at any time with no penalty. If you cancel within the first 5 days of a new month we will refund your money.
 
-If you’d like to cancel your membership, please [[contact us|Contact-Chimera]].
+If you’d like to cancel your membership, please [[contact us|Contact]].
 
 ##### Are There Any Setup Fees
 
