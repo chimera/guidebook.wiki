@@ -29,24 +29,24 @@ Becoming a member of Chimera comes with a lot of benefits, including:
 
 ## Membership FAQ
 
-### What Equipment Do You Have?
+##### What Equipment Do You Have?
 
 Check out our [[tools and equipment page|Tools-and-Equipment]] for an updated list of our equipment.
 
-### What Membership Commitment Do You Require?
+##### What Membership Commitment Do You Require?
 
 At this time, we don’t require any membership commitment though we ask you to give us a heads up if you’re going to cancel.
 
-### What Is The Cancellation Policy?
+##### What Is The Cancellation Policy?
 
 You can cancel at any time with no penalty. If you cancel within the first 5 days of a new month we will refund your money.
 
 If you’d like to cancel your membership, please [[contact us|Contact-Chimera]].
 
-### Are There Any Setup Fees
+##### Are There Any Setup Fees
 
 At this point, there are no setup fees to become a member. We may decide to change this in the future if we deem it necessary.
 
-### Are There Any Other Fees?
+##### Are There Any Other Fees?
 
 If you lose your RFID card, it will cost you $10 to replace it.
