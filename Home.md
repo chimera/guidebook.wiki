@@ -8,6 +8,7 @@ Welcome to Chimera's official wiki!
 
 ## Space
 
+- [[New shop layout|New-Shop-Layout]]
 - [[List of tools and equipment|Tools-and-Equipment]]
 - [[Wishlist|Wishlist]]
 - [[How to get trained on equipment|Training]]
