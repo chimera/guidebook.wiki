@@ -1,0 +1,33 @@
+
+- [x] Sign lease
+- [x] Pay security deposit
+- [x] Launch IndieGoGo campaign
+- [ ] IndieGoGo handout
+- [ ] Hire staff (how?)
+  - [ ] Volunteer checklist
+  - Volunteer staff:
+    - Discount/free membership depending on # of hours
+    - Apply to volunteer (application)
+    - Requires an interview
+    - 4hr/wk => 50% membership
+    - 8hr/wk => free membership
+- [ ] Form community partnerships
+  - [ ] SSU
+  - [ ] SRJC
+- [ ] Fill out supply wish list
+  - [ ] Teams responsible for everything required for their area (down to paper towels, etc)
+- [ ] Form sub-teams
+  - [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
