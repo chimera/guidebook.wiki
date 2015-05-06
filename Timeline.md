@@ -1,4 +1,4 @@
-**Lease:**
+# Lease:
 
 - [x] Sign lease
 - [x] Pay security deposit
