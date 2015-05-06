@@ -3,7 +3,7 @@
 - [x] Sign lease
 - [x] Pay security deposit
 - [x] Launch IndieGoGo campaign
-- [ ] What else?
+- [ ] *What else?*
 
 
 **IndieGoGo Campaign:**
