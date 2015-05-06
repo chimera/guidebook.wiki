@@ -44,7 +44,7 @@ Chimera is in need of the following items to outfit our space. If you have some 
 ## Other
 
 - Money!
-- The answer to the meaning of life (and no, we won’t accept 47 as an answer!)
+- The answer to the meaning of life (and no, we won’t accept 42 as an answer!)
 
 ## Not in the list?
 
