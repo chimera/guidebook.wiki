@@ -1,33 +1,22 @@
 Ordered by importance
 
-0. [ ] Launch pre-sale signup page
-0. [ ] Schedule BBQ potluck to form sub-teams
+- [ ] Launch pre-sale signup page
+- [ ] Schedule BBQ potluck to form sub-teams
   - [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
-  - [ ] Update wiki with wish list in order of priority
-0. [ ] IndieGoGo handout (Ben to design)
+  - [ ] Update wiki with wish list in order of priority w/ approx/range of cost (send to <info@chimeraarts.org>)
+- [ ] Build out membership search tool (Dana)
+- [ ] IndieGoGo handout (Ben to design) 
   - Brief info about Chimera
   - Link to campaign
   - Snippet about 
-0. [ ] IndieGoGo link on website
-0. [ ] Shop buildout budget
-0. [ ] Space advertising brochure
+- [ ] IndieGoGo link on website
+- [ ] Shop buildout budget
 
-
-**Shop Buildout:**
 
 - [ ] Find fencing for back lot (Rob?)
 - [ ] RFID checkin system
-- [ ] Fill out supply wish list
-  - [ ] Teams responsible for everything required for their area (down to paper towels, etc)
-
-
-**Events:**
-
+- [ ] Build lockers
 - [ ] Schedule pre-launch party (Joe)
-
-
-**Marketing & Outreach:**
-
 - [ ] Create new website
 - [ ] Create handout for new space
   - Welding, woodworking, jewelry, etc...
@@ -35,11 +24,6 @@ Ordered by importance
   - Training
   - Pricing
   - Contact info (website, email, phone, etc)
-
-
-**Operations:**
-
-
 - [ ] Hire staff (how?)
   - [ ] Volunteer checklist
   - Volunteer staff:
@@ -48,7 +32,6 @@ Ordered by importance
     - Requires an interview
     - 4hr/wk => 50% membership
     - 8hr/wk => free membership
-- [ ] Build out membership search tool (Dana)
 - [ ] Create membership welcome packet
   - Hours
   - Class info
@@ -58,10 +41,6 @@ Ordered by importance
   - Links to social media
   - Meetup link
   - Newsletter links
-
-**Community:**
-
-
 - [ ] Form community partnerships
   - [ ] SSU
   - [ ] SRJC
