@@ -1,16 +1,17 @@
+### Lease
 
 - [x] Sign lease
 - [x] Pay security deposit
 - [x] Launch IndieGoGo campaign
 
 
-## IndieGoGo Campaign
+### IndieGoGo Campaign
 
 - [ ] IndieGoGo handout
 - [ ] IndieGoGo link on website
 
 
-## Shop Buildout
+### Shop Buildout
 
 - [ ] Find fencing for back lot (Rob?)
 - [ ] RFID checkin system
@@ -18,11 +19,23 @@
   - [ ] Teams responsible for everything required for their area (down to paper towels, etc)
 
 
-## Events
+### Events
 
 - [ ] Schedule pre-launch party (Joe)
 
-## Operations
+
+### Marketing & Outreach
+
+- [ ] Create new website
+- [ ] Create handout for new space
+  - Welding, woodworking, jewelry, etc...
+  - Class info
+  - Training
+  - Pricing
+  - Contact info (website, email, phone, etc)
+
+
+### Operations
 
 - [ ] Form sub-teams
 - [ ] Hire staff (how?)
@@ -35,8 +48,10 @@
     - 8hr/wk => free membership
 
 
-## Community
+### Community
 
+- [ ] Launch pre-sale signup page
 - [ ] Form community partnerships
   - [ ] SSU
   - [ ] SRJC
+  - Who else?
