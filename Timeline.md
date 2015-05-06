@@ -1,15 +1,16 @@
-**Lease:**
+Ordered by importance
 
-- [x] Sign lease
-- [x] Pay security deposit
-- [x] Launch IndieGoGo campaign
-- [ ] *What else?*
-
-
-**IndieGoGo Campaign:**
-
-- [ ] IndieGoGo handout
-- [ ] IndieGoGo link on website
+0. [ ] Launch pre-sale signup page
+0. [ ] Schedule BBQ potluck to form sub-teams
+  - [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
+  - [ ] Update wiki with wish list in order of priority
+0. [ ] IndieGoGo handout (Ben to design)
+  - Brief info about Chimera
+  - Link to campaign
+  - Snippet about 
+0. [ ] IndieGoGo link on website
+0. [ ] Shop buildout budget
+0. [ ] Space advertising brochure
 
 
 **Shop Buildout:**
@@ -38,7 +39,7 @@
 
 **Operations:**
 
-- [ ] Form sub-teams
+
 - [ ] Hire staff (how?)
   - [ ] Volunteer checklist
   - Volunteer staff:
@@ -60,7 +61,7 @@
 
 **Community:**
 
-- [ ] Launch pre-sale signup page
+
 - [ ] Form community partnerships
   - [ ] SSU
   - [ ] SRJC
