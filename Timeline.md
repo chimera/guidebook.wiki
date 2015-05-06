@@ -46,7 +46,16 @@
     - Requires an interview
     - 4hr/wk => 50% membership
     - 8hr/wk => free membership
-
+- [ ] Build out membership search tool (Dana)
+- [ ] Create membership welcome packet
+  - Hours
+  - Class info
+  - Being a teacher
+  - Contact info
+  - Training info
+  - Links to social media
+  - Meetup link
+  - Newsletter links
 
 **Community:**
 
