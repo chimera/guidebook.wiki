@@ -10,6 +10,7 @@ Chimera is in need of the following items to outfit our space. If you have some 
 
 ## Organizational
 
+- lockers
 - Cabinets
 - Storage containers
 - Peg boards (and hooks)
