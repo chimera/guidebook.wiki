@@ -12,6 +12,7 @@ Welcome to Chimera's official wiki!
 - [[List of tools and equipment|Tools-and-Equipment]]
 - [[Wishlist|Wishlist]]
 - [[How to get trained on equipment|Training]]
+- [[Electrical build out]]
 
 ## Events, Classes and Meetups
 
