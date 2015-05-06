@@ -16,8 +16,6 @@ Ordered by importance
   - Snippet about 
 - [ ] IndieGoGo link on website
 - [ ] Shop buildout budget
-
-
 - [ ] Find fencing for back lot (Rob?)
 - [ ] RFID checkin system
 - [ ] Build lockers
