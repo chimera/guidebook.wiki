@@ -5,16 +5,12 @@ Ordered by importance
   - [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
   - [ ] Update wiki with wish list in order of priority w/ approx/range of cost (send to <info@chimeraarts.org>)
 - [ ] Build out membership search tool (Dana)
+- [[IndieGoGo campaign|IndieGoGo-Campaign]]
 - [ ] Create plans for shop tables (Kyle, JJ)
   - What dimensions? 
   - Need any plugs?
   - What kind of wheels? (locking casters)
   - Standing or sitting?
-- [ ] IndieGoGo handout (Ben to design) 
-  - Brief info about Chimera
-  - Link to campaign
-  - Snippet about 
-- [ ] IndieGoGo link on website
 - [ ] Shop buildout budget
 - [ ] Find fencing for back lot (Rob?)
 - [ ] RFID checkin system
