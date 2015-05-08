@@ -7,9 +7,15 @@ Main contact: [Joe Szuecs](joe@chimeraarts.org)
 
 - [ ] [Terry, Ben]: Create IndieGoGo handout for MakerFaire
   - Ben to design
-  - Brief info about Chimera
+  - Half page, double sided color
+  - Print 500-1000 depending on costs
+  - Brief info about Chimera (similar to current handout)
   - Link to campaign
-- [ ] IndieGoGo link on website
+  - Brief list of rewards
+- [ ] [Dana] IndieGoGo link on website
+- Publicize
+  - [ ] Article in PD/Bohemian
+  - [ ] Campaign update email
 
 
 ## Post-Campaign
