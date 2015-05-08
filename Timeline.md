@@ -47,4 +47,5 @@ Ordered by importance
 - [ ] Form community partnerships
   - [ ] SSU
   - [ ] SRJC
+  - [ ] Analy High School (Casey)
   - Who else?
