@@ -5,7 +5,7 @@ Main contact: [Joe Szuecs](joe@chimeraarts.org)
 
 ## Mid-Campaign
 
-- [ ] @TerryBeyak @: Create IndieGoGo handout for MakerFaire
+- [ ] Terry, Ben: Create IndieGoGo handout for MakerFaire
   - Ben to design
   - Brief info about Chimera
   - Link to campaign
