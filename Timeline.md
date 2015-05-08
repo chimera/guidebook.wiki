@@ -15,7 +15,7 @@ Ordered by importance
 - [ ] Find fencing for back lot (Rob?)
 - [ ] RFID checkin system
 - [ ] Build lockers
-- [ ] Schedule pre-launch party (Joe)
+- [[Pre-launch party|IndieGoGo-Campaign]]
 - [ ] Create new website
 - [ ] Create handout for new space
   - Welding, woodworking, jewelry, etc...
