@@ -23,6 +23,7 @@ Ordered by importance
   - Training
   - Pricing
   - Contact info (website, email, phone, etc)
+- [ ] [[Financial Planning|Financial-Planning]]
 - [ ] Hire staff (how?)
   - [ ] Volunteer checklist
   - Volunteer staff:
