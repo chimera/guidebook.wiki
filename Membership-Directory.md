@@ -71,6 +71,20 @@ As a former Yahoo! employee, he was the initial member of the Yahoo! Media Innov
 - <caleb@chimeraarts.org>
 - <http://fire.coop/>
 
+
+## Kyle Thompson
+
+![](http://cl.ly/avGC/Screen%20Shot%202015-05-09%20at%208.57.56%20PM.png)
+
+Kyle Thompson is a metal fabricator who honed his skills in some of the harshest environments and working with the toughest deadlines.
+
+Kyle has been building custom motorcycles with Kraus Motor Company since 2009. His work on the Bolide bike helped take home the AMD Championship in 2011, winning 1st place in North America and 3rd place in the world. In further pursuit of his interest in art installation, Kyle joined Burning Man’s DPW Metal Shop Crew in 2012 and helped create a city of 50,000 plus participants and artists.
+
+When Kyle is not in the desert or at the Kraus Motor Company shop in the redwood forests of Cazadero, he’s at Chimera Art Space working on creating Sonoma County’s first ever communal fabrication art facility.
+
+- <http://www.krausmotorco.com/>
+
+
 ## Chris Reyes
 
 ![](http://cl.ly/avQv/Screen%20Shot%202015-05-09%20at%208.55.39%20PM.png)
