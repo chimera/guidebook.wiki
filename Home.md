@@ -25,7 +25,7 @@ Welcome to Chimera's official wiki!
 - [[How to get trained on equipment|Training]]
 
 
-### Current Projects
+### Operations and Planning
 
 - [[Project timeline|Timeline]]
 - [[Electrical build out]]
