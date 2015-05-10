@@ -21,7 +21,11 @@ Ordered by importance
   - Need any plugs?
   - What kind of wheels? (locking casters)
   - Standing or sitting?
-- [ ] Shop buildout budget
+- [ ] Shop buildout
+  - Budget
+  - [ ] Mark out place for trailer in outside space
+  - [ ] Find someone to move trailer
+  - [ ] 
 - [ ] Find fencing for back lot (Rob?)
 - [ ] RFID checkin system
 - [ ] Build lockers
@@ -56,3 +60,8 @@ Ordered by importance
   - [ ] SRJC
   - [ ] Analy High School (Casey)
   - Who else?
+
+- Website/Marketing
+  - [ ] Fill out content on Squarespace Site
+  - [ ] Replace current site with Squarespace
+  - 
