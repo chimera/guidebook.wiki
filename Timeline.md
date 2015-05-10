@@ -1,5 +1,12 @@
 Ordered by importance
 
+## Week of May 11
+- [ ]Send newsletter campaign update
+- [ ]Put Indiegogo campaign on website
+- [ ]Schedule Shop planning/workday
+- [ ]Launch and announce Presale app
+
+
 - [ ] Launch pre-sale signup page
 - [ ] Schedule BBQ potluck to form sub-teams
   - [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
