@@ -1,1 +1,10 @@
-COming soon
+- [ ] Stripe transaction logging
+  - Membership:
+    - Generate CSV listing membership income per person
+- Budgeting
+- Bank Reconciliation
+- Reporting
+- Fund Accounting
+- Donation Process
+- Payroll?
+- Goal Setting (e.g. Donation amounts, new memberships, classes held)
