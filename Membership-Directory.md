@@ -30,6 +30,22 @@ I create educational videos and content that you can find on my website and my Y
 - <http://www.youtube.com/user/nancylthamilton>
 
 
+## Dana Woodman
+
+![](http://cl.ly/avDY/Screen%20Shot%202015-05-09%20at%208.54.19%20PM.png)
+
+I started Chimera in early 2012 because I felt a need for a community arts and makerspace in Sonoma County. I had been making art out of my small apartment and was growing frustrated by the lack of space and a dire need for a community of people I could get inspired by. I’m always blow away by the talented and passionate people in this area.
+
+I’ve been a software developer since 2004, specializing in web development and front-end design. I can write in a multitude of languages including Ruby, Python, Go, and JavaScript.
+
+I also have some experience writing software for interactive projects, including writing the software that runs the Chimera RFID security system.
+
+**Interests:** software development, micro electronics (Arduino, Raspberry Pi, etc…), 3D printing, laser cutting, fabrication (welding, CNC, woodworking)
+
+- <http://danawoodman.com>
+- <dana@chimeraarts.org>
+
+
 ## Bruce Shapiro
 
 ![](http://cl.ly/avLr/Screen%20Shot%202015-05-09%20at%208.43.50%20PM.png)
@@ -42,6 +58,21 @@ Most recently, I have discovered (and fallen deeply in love) with makerspaces, s
 
 - <http://taomc.com/>
 - <http://egg-bot.com/>
+
+
+## Chris Reyes
+
+![](http://cl.ly/avQv/Screen%20Shot%202015-05-09%20at%208.55.39%20PM.png)
+
+My current career has been in manufacturing test engineering since about 2005. I’ve designed test equipment and currently push 1’s and 0’s around to run test racks. I work in the solar energy industry.
+
+I invariably balance my bicycle at red lights, enjoy my neighbor’s home brew and like watching cats. (They move so unnaturally!) On the creative side, I’ve made great cat ‘furniture’, stout human furniture and recently a quadruped creature costume that occasionally walks through Sebastopol.
+
+I’d really like to revive my rusty micro-processor and welding skills. My next big projects will be Daft Punk helmets and a bamboo bicycle.
+
+I’d really like to connect to creative local people.
+
+- <teenyhermitcrab@gmail.com>
 
 
 ## Bryce Dow-Williamson
@@ -86,6 +117,34 @@ Entrepreneurship-wise, I love talking about anything that involves strategy and 
 
 - <SeanWilliamson707@gmail.com>
 - 707-738-2752
+
+
+## Jim Wheaton
+
+![](http://cl.ly/avWL/Screen%20Shot%202015-05-09%20at%208.51.49%20PM.png)
+
+Jim has worked in the computer software world his whole life. Mostly he concentrates on audio and music applications, having worked as a consultant for many companies and for Yamaha Music Technologies, Mixman Technologies, and most recently, Audible Magic Corp. His own company, Harmonic Systems, Inc. produces software products for fun and profit.
+
+He has lived in Sebastopol for 13 years and is an active bass guitarist. He enjoys fixing old instruments and finding new homes for them, as well as inventing gizmos and gadgets. He very happy to have found a group of smart, creative, and friendly folks who call themselves Chimera.
+
+- <harmonicsystems.net>
+- <jim@harmonicsystems.net>
+
+## Randy Hall
+
+![](http://cl.ly/avA1/Screen%20Shot%202015-05-09%20at%208.50.56%20PM.png)
+
+A transplant from Silicon Valley, Randy has been into technology his entire life. From his first Apple II Plus, loading games like Ultima II from his super sleek 5.25-inch floppy drive, all the way to working for high-tech giant Intel (when it was still small enough to be called “Little Blue”) for over 15 years, Randy has seen Silicon Valley come of age, and then some. Along the way he discovered that the Silicon Valley lifestyle was shortening his lifespan, so in 2006 he took the biggest risk of his life and moved to Sonoma County with his family.
+
+You might ask, “what does this have to do with film?” to which Randy replies, “quiet, I’m telling a story here.”
+
+Despite his software engineering background and high-tech pedigree, he recently trained at the San Francisco School of Digital Filmmaking in an intensive 12-month filmmaking program, which, when combined with his decades of South Bay living and deep knowledge of technology, digital marketing, and business, instantly turned the lightbulb on inside his skull. He’s now building his production company one client at a time, with a clever blend of storytelling and visual effects. His short documentary “Udderly Direct” was screened at several film festivals, including the Sebastopol Documentary Film Festival in 2013. He has produced and filmed other award-winning short films in his relatively short film career and is on his way to becoming a producer to be reckoned with. In 2013, back when Chimera was still a toddler, Randy produced and directed a short film for the 48 Hour Film Project Santa Rosa along with an all-Sonoma County cast and crew, with the team headquartered at the Chimera Art Space for the weekend of the event.
+
+From 2007 to 2012, Randy produced and co-hosted a wine industry-related radio/podcast program called Wine Biz Radio along with his best buddies Rick “Kaz” Kasmier and Christophe “X” Smith. They have dreams of a reunion tour; but honestly, they need their time apart. Lately, Randy has started a new podcast, much in the same vein as Wine Biz Radio, but about the film industry. He hosts it along with a fine young gentleman in San Francisco named Ben Yennie, with the working title of “Film Insight: The Producer Foundry Podcast”. Yes, it’s something of a mouthful, and they’re still working on it.
+
+When he grows up, Randy wants to be the ultimate Renaissance Man, moving freely between the realms of art, science, philosophy, business, and politics with an ease unknown to mere mortals. But in the meantime, he’s down for creating film and other art projects, reawakening the wounded software development child inside him, and hacking on electronics, while learning to build laser cutters and CNC mills and 3D printers, all from scratch (if he has anything to say about it!)
+
+- <http://vomproductions.com/>
 
 
 ## Thorn
