@@ -1,35 +1,41 @@
 Welcome to Chimera's official wiki!
 
-## Membership
 
-- [[Becoming a member|Become-a-member]]
-- [[Member directory|Membership-Directory]]
-- [[Membership Agreement|Membership-Agreement]]
+### Getting Involved
 
-## Space
-
-- [[New shop layout|New-Shop-Layout]]
-- [[List of tools and equipment|Tools-and-Equipment]]
-- [[Wishlist|Wishlist]]
-- [[How to get trained on equipment|Training]]
-- [[Electrical build out]]
-
-## Events, Classes and Meetups
-
-- [Our Meetup.com page](http://www.meetup.com/Chimera-Arts-Maker-Space/) where we post most of the events going on at Chimera.
-- [Calendar of events](http://chimeraarts.org/calendar/)
-- [[Learn how to teach at Chimera|teaching]]
-
-## Get Involved
-
+- [[How to become a member|Become-a-member]]
+  - [[Our membership agreement and waiver|Membership-Agreement]]
 - [[Donate to Chimera!|Donate]]
+  - [[Tools and materials wishlist|Wishlist]]
+- [[Teach at Chimera|teaching]]
+
+
+### Our Community
+
+- [[Our member directory|Membership-Directory]]
+- [Our Meetup.com page](http://www.meetup.com/Chimera-Arts-Maker-Space/) where we post most of the events going on at Chimera.
 - [Slack](https://chimera-art-space.slack.com/) - Our chatroom (public, but an invite is required, [ask us for an invite](info@chimeraarts.org)).
 - [Facebook Group](https://www.facebook.com/groups/chimera.art.space/) - Active place for sharing and discussion.
+- [Calendar of events](http://chimeraarts.org/calendar/)
 
-## About Chimera
 
+### Member Resources
+
+- [[List of tools and equipment|Tools-and-Equipment]]
+- [[How to get trained on equipment|Training]]
+
+
+### Current Projects
+
+- [[Project timeline|Timeline]]
+- [[Electrical build out]]
+- [[New shop layout|New-Shop-Layout]]
 - [[Committees|Committees]]
   - [[Fabrication Committee|Fabrication-Committee]]
+
+
+### About Chimera
+
 - [[History|History]]
 - [[Board and leadership|Leadership]]
 - [[Contact Chimera|contact]]
