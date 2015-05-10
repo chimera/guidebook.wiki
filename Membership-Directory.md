@@ -1,4 +1,3 @@
-
 ### Ben Grace
 
 ![](http://cl.ly/av7n/Screen%20Shot%202015-05-09%20at%208.35.37%20PM.png)
@@ -9,6 +8,40 @@ I'm a UX designer for a distributed company by day and a fine artist by night. F
 
 - <http://bengrace.com>
 - [Email](ben@bengrace.com)
+
+### Lee Vandeveer
+
+![](http://cl.ly/avYG/Screen%20Shot%202015-05-09%20at%208.41.30%20PM.png)
+
+I am a painter and educator and the desire to explore new artistic possibilities through community at Chimera. I taught high school art(all grades)and have a keen desire to create classes for multi-age groups. I am excited to be a member of such an amazing maker community.
+
+
+### Nancy L.T. Hamilton
+
+![](http://cl.ly/avBs/Screen%20Shot%202015-05-09%20at%208.42.31%20PM.png)
+
+I’m Nancy L. T. Hamilton (middle initials stand for Lee Tool or as others will testify, the L. T. stands for “Loose Tongue”) and I am a jeweler, a jewelry designer and an artist. I create jewelry that I call “modern romantic”. My jewelry tells stories.
+
+I use a variety of different materials in creating my work. The design dictates the type of material that is used.
+
+I create educational videos and content that you can find on my website and my YouTube channel
+
+- <http://www.nancylthamilton.com/>
+- <http://www.youtube.com/user/nancylthamilton>
+
+
+### Bruce Shapiro
+
+![](http://cl.ly/avLr/Screen%20Shot%202015-05-09%20at%208.43.50%20PM.png)
+
+Trained for and practiced internal medicine for five years, before discovering what was to become a lifelong obsession with connecting things that move to a computer. My first experiments with stepper motors in 1990 resulted in Eggbot– a spherical plotter for decorating my kids’ Easter eggs. Twenty years later I teamed up with Evil Mad Science Laboratories, which led to its release as an open-source project and popular seller on their site.
+
+My continued fascination with motion control branched into art and educational uses– as artist-in-residence at the Science Museum of Minnesota, 2001-4, I taught classes (kids building and programming their Eggbots) and worked on NSF-funded grants creating exhibits. During the same period, I began ongoing series of large scale motion control sculptures that have been permanently installed in science centers in the US, Canada, Europe, and Australia. More info on both the educational and art sides of my work can be found on my site.
+
+Most recently, I have discovered (and fallen deeply in love) with makerspaces, starting as a member of [The Mill](http://www.mnmill.org/) in Minneapolis and then as one of the founders of [Nordeast Makers](http://nordeastmakers.com/) in St. Paul. Now that my wife and I have moved out to Sebastopol, I am delighted to find Chimera and its wonderful community– my hope is to continue both making, teaching and learning here!
+
+- <http://taomc.com/>
+- <http://egg-bot.com/>
 
 
 ### Meshach Sabbah Ross
