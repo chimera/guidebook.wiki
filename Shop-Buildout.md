@@ -5,3 +5,8 @@ Budget: https://docs.google.com/spreadsheets/d/1xcntRC3KKN8JpDO-pvtPICCw5yIbV8JW
 - [ ] Talk with city inspector (Rob)
 - [ ] Electrical Plan (Rebecca)
 - [ ] 
+
+## Other Shop Pages
+- [[Jewelry Studio|Jewelry-Studio]]
+- [[Metal Shop|Metal-Shop]]
+- [[Wood Shop|Wood-Shop]]
