@@ -42,6 +42,11 @@ Chimera is in need of the following items to outfit our space. If you have some 
 - Christmas lights (working ones please!)
 - Awesome art!
 
+## See also Wishlists on Shop/Studio pages
+- [[Jewelry Studio|Jewelry-Studio]]
+- [[Metal Shop|Metal-Shop]]
+- [[Wood Shop|Wood-Shop]]
+
 ## Other
 
 - Money!
