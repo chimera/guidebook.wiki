@@ -1,31 +1,46 @@
-## General Tasks
-### Week of May 11
-- [ ] Send newsletter campaign update
-  - [ ] Add presale app
-- [ ] Put Indiegogo campaign on website
-- [ ] Schedule Shop planning/workday
-- [ ] Launch and announce Presale app
-  - [ ] Post Presale app on website
-- [ ] Set up security camera
+# General Tasks
 
-### Future
-- [ ] Launch pre-sale signup page
-- [ ] Schedule BBQ potluck to form sub-teams
-  - [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
-  - [ ] Update wiki with wish list in order of priority w/ approx/range of cost (send to <info@chimeraarts.org>)
-- [ ] Build out membership search tool (Dana)
+## Week of May 11
+
+- [ ] Send newsletter campaign update (Dana)
+  - [ ] Add presale app
+- [ ] Put Indiegogo campaign on website (Dana)
+- [ ] Schedule Shop planning/workday (Rebecca)
+- [ ] Launch and announce Presale app (Dana)
+  - [ ] Post Presale app on website (Dana)
+- [ ] Set up security camera (Robert)
+- [ ] Schedule BBQ potluck to form sub-teams (Rebecca)
+
+
+# Projects / Areas
+
 - [[IndieGoGo campaign|IndieGoGo-Campaign]]
+- New website
+  - Transfer old content
+  - Link to signup and presale
+  - [ ] Fill out content on Squarespace Site
+  - [ ] Replace current site with Squarespace (migrate DNS)
+- Buildout
+  - [ ] Find fencing for back lot (Rob?)
+  - [ ] RFID checkin system
+  - [ ] Build lockers
+- [ ] Form community partnerships
+  - [ ] SSU
+  - [ ] SRJC
+  - [ ] Analy High School (Casey)
+  - Who else?
+- [ ] [[Financial Planning|Financial-Planning]]
+- [ ] Membership search tool (Dana)
+
+
+## Future
+
+- [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
+
 - [ ] Shop buildout
   - Budget
   - [ ] Mark out place for trailer in outside space
   - [ ] Find someone to move trailer
-  - [ ] 
-- [ ] Find fencing for back lot (Rob?)
-- [ ] RFID checkin system
-- [ ] Build lockers
-- [[Pre-launch party|IndieGoGo-Campaign]]
-- [ ] Create new website
-
 - [ ] Hire staff (how?)
   - [ ] Volunteer checklist
   - Volunteer staff:
@@ -36,6 +51,7 @@
     - 8hr/wk => free membership
 
 ### Operations
+
 - [ ] Create membership welcome packet
   - Hours
   - Class info
@@ -52,22 +68,12 @@
   - Pricing
   - Contact info (website, email, phone, etc)
 
-### Organizational Development
-- [ ] Form community partnerships
-  - [ ] SSU
-  - [ ] SRJC
-  - [ ] Analy High School (Casey)
-  - Who else?
-- [ ] [[Financial Planning|Financial-Planning]]
-
-### Website/Marketing
-  - [ ] Fill out content on Squarespace Site
-  - [ ] Replace current site with Squarespace
-
 ## Metal Shop
+
 Visit the Metal Shop's [[Active Task|Metal-Shop#active-tasks]] Section
 
 ## Woodshop
 
 ## Jewelry Studio
+
 Visit the Jewelry Studio's [[Active Task|Jewelry-Studio#active-tasks]] Section
