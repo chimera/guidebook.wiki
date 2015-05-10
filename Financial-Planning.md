@@ -1,6 +1,8 @@
 - [ ] Stripe transaction logging
   - Membership:
     - Generate CSV listing membership income per person
+- Expense Reporting
+  - Recording of amount, and purpose
 - Budgeting
 - Bank Reconciliation
 - Reporting
@@ -8,3 +10,11 @@
 - Donation Process
 - Payroll?
 - Goal Setting (e.g. Donation amounts, new memberships, classes held)
+
+## Department Budgets
+
+- Metal Shop Budget
+  - 
+- Jewelry Budget
+
+- 
