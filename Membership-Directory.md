@@ -1,3 +1,5 @@
+Below are just some of the awesome members you'll find at Chimera. Are you a member and want to be on this page? [[Contact us!|Contact]]
+
 # Ben Grace
 
 ![](http://cl.ly/av7n/Screen%20Shot%202015-05-09%20at%208.35.37%20PM.png)
