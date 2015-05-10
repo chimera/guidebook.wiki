@@ -14,7 +14,7 @@ Main contact: [Joe Szuecs](joe@chimeraarts.org)
   - Brief list of rewards
 - [ ] [Dana] IndieGoGo link on website
 - Publicize
-  - [ ] Article in PD/Bohemian
+  - [ ] Article in PD/Bohemian (see [draft article here](IndieGoGo-Press-Release-(DRAFT)))
   - [ ] Campaign update email
 
 
