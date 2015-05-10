@@ -1,4 +1,6 @@
-Responsible: 
+Responsible: Nancy, Rebecca, Suga
+
+## Active tasks
 
 ## What we have
 
