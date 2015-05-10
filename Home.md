@@ -12,8 +12,8 @@ Welcome to Chimera's official wiki!
 
 ### Our Community
 
-- [[Our member directory|Membership-Directory]]
-- [Our Meetup.com page](http://www.meetup.com/Chimera-Arts-Maker-Space/) where we post most of the events going on at Chimera.
+- [[Our member directory|Membership-Directory]] - Profiles on some of the awesome members in our community
+- [Our Meetup.com page](http://www.meetup.com/Chimera-Arts-Maker-Space/) - Where we post most of the events going on at Chimera.
 - [Slack](https://chimera-art-space.slack.com/) - Our chatroom (public, but an invite is required, [ask us for an invite](info@chimeraarts.org)).
 - [Facebook Group](https://www.facebook.com/groups/chimera.art.space/) - Active place for sharing and discussion.
 - [Calendar of events](http://chimeraarts.org/calendar/)
