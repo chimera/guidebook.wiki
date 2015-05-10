@@ -1,10 +1,13 @@
 Ordered by importance
 
 ## Week of May 11
-- [ ]Send newsletter campaign update
-- [ ]Put Indiegogo campaign on website
-- [ ]Schedule Shop planning/workday
-- [ ]Launch and announce Presale app
+- [ ] Send newsletter campaign update
+  - [ ] Add presale app
+- [ ] Put Indiegogo campaign on website
+- [ ] Schedule Shop planning/workday
+- [ ] Launch and announce Presale app
+  - [ ] Post Presale app on website
+- 
 
 
 - [ ] Launch pre-sale signup page
