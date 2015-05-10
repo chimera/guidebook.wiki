@@ -23,7 +23,7 @@ Welcome to Chimera's official wiki!
 
 - [[List of tools and equipment|Tools-and-Equipment]]
 - [[How to get trained on equipment|Training]]
-
+- [Add your profile to our member directory](https://docs.google.com/forms/d/1PP_K-go0BkGHe9hJFWcDisXzrZNN6yZsbTBjxgs9MAU/viewform)
 
 ### Operations and Planning
 
