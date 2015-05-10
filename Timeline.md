@@ -7,7 +7,7 @@ Ordered by importance
 - [ ] Schedule Shop planning/workday
 - [ ] Launch and announce Presale app
   - [ ] Post Presale app on website
-- 
+- [ ] Set up security camera
 
 
 - [ ] Launch pre-sale signup page
