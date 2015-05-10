@@ -7,7 +7,7 @@ Welcome to Chimera's official wiki!
   - [[Our membership agreement and waiver|Membership-Agreement]]
 - [[Donate to Chimera!|Donate]]
   - [[Tools and materials wishlist|Wishlist]]
-- [[Teach at Chimera|teaching]]
+- [[Teach at Chimera|Teach-at-Chimera]]
 
 
 ### Our Community
