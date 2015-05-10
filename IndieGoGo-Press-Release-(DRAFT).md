@@ -19,7 +19,7 @@ more shop space for co-working and fabrication. It will provide the needed capac
 expand their current programs and implement many more that have been contingent on 
 space, including youth programs, classes and workshops, and community partnerships 
 with schools and arts organizations. The new space will include a wood shop, metal 
-shop, co-working space and private artists studios available for rent by it’s members.  
+shop, and co-working space.  
 Chimera is a 501c3 non profit supported by members. In order to get the new space 
 ready for move in in July, Chimera has launched an Indiegogo campaign and is 
 planning a grand opening event. They are also in the process of welcoming new 
