@@ -9,7 +9,7 @@ I'm a UX designer for a distributed company by day and a fine artist by night. F
 **Interests:** electronics, entrepreneurship, fine art, meeting creative people, painting, photography, software development/programming, technology, woodworking
 
 - <http://bengrace.com>
-- [Email](ben@bengrace.com)
+- <ben@bengrace.com>
 
 # Lee Vandeveer
 
@@ -156,6 +156,7 @@ He has lived in Sebastopol for 13 years and is an active bass guitarist. He enjo
 
 - <harmonicsystems.net>
 - <jim@harmonicsystems.net>
+
 
 # Randy Hall
 
