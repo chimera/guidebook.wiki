@@ -27,7 +27,7 @@ Welcome to Chimera's official wiki!
 
 ### Operations and Planning
 
-- [[Project timeline|Timeline]]
+- **[[Active Projects|Active-Projects]]**
 - [[Electrical build out]]
 - [[New shop layout|New-Shop-Layout]]
 - [[Committees|Committees]]
