@@ -1,4 +1,4 @@
-## Ben Grace
+# Ben Grace
 
 ![](http://cl.ly/av7n/Screen%20Shot%202015-05-09%20at%208.35.37%20PM.png)
 
@@ -9,14 +9,14 @@ I'm a UX designer for a distributed company by day and a fine artist by night. F
 - <http://bengrace.com>
 - [Email](ben@bengrace.com)
 
-## Lee Vandeveer
+# Lee Vandeveer
 
 ![](http://cl.ly/avYG/Screen%20Shot%202015-05-09%20at%208.41.30%20PM.png)
 
 I am a painter and educator and the desire to explore new artistic possibilities through community at Chimera. I taught high school art(all grades)and have a keen desire to create classes for multi-age groups. I am excited to be a member of such an amazing maker community.
 
 
-## Nancy L.T. Hamilton
+# Nancy L.T. Hamilton
 
 ![](http://cl.ly/avBs/Screen%20Shot%202015-05-09%20at%208.42.31%20PM.png)
 
@@ -30,7 +30,7 @@ I create educational videos and content that you can find on my website and my Y
 - <http://www.youtube.com/user/nancylthamilton>
 
 
-## Dana Woodman
+# Dana Woodman
 
 ![](http://cl.ly/avDY/Screen%20Shot%202015-05-09%20at%208.54.19%20PM.png)
 
@@ -46,7 +46,7 @@ I also have some experience writing software for interactive projects, including
 - <dana@chimeraarts.org>
 
 
-## Bruce Shapiro
+# Bruce Shapiro
 
 ![](http://cl.ly/avLr/Screen%20Shot%202015-05-09%20at%208.43.50%20PM.png)
 
@@ -60,7 +60,7 @@ Most recently, I have discovered (and fallen deeply in love) with makerspaces, s
 - <http://egg-bot.com/>
 
 
-## Caleb Adam Haye
+# Caleb Adam Haye
 
 ![](http://cl.ly/av1o/Screen%20Shot%202015-05-09%20at%208.56.53%20PM.png)
 
@@ -72,7 +72,7 @@ As a former Yahoo! employee, he was the initial member of the Yahoo! Media Innov
 - <http://fire.coop/>
 
 
-## Kyle Thompson
+# Kyle Thompson
 
 ![](http://cl.ly/avGC/Screen%20Shot%202015-05-09%20at%208.57.56%20PM.png)
 
@@ -85,7 +85,7 @@ When Kyle is not in the desert or at the Kraus Motor Company shop in the redwood
 - <http://www.krausmotorco.com/>
 
 
-## Chris Reyes
+# Chris Reyes
 
 ![](http://cl.ly/avQv/Screen%20Shot%202015-05-09%20at%208.55.39%20PM.png)
 
@@ -100,7 +100,7 @@ I’d really like to connect to creative local people.
 - <teenyhermitcrab@gmail.com>
 
 
-## Bryce Dow-Williamson
+# Bryce Dow-Williamson
 
 ![](http://cl.ly/avDM/Screen%20Shot%202015-05-09%20at%208.49.03%20PM.png)
 
@@ -111,7 +111,7 @@ Bryce was an integral part of the [Boogie Room and Gardens](http://www.metroacti
 Down to help with any organization, advertising, art cars, welding or whatever for the good of the group
 
 
-## Meshach Sabbah Ross
+# Meshach Sabbah Ross
 
 Hey! I'm Meshach! Wassup! Let's build stuff!
 
@@ -121,7 +121,7 @@ Hey! I'm Meshach! Wassup! Let's build stuff!
 - 707-217-4276
 
 
-## Jean Jaques Collins
+# Jean Jaques Collins
 
 I have been a furniture refinisher/woodworker for over 20 years. As a young adult I used to craft jewelry and I'm looking to rekindle my passion in crafting things. I have studied bicycle mechanics and am interested in anything involving personal transportation vehicles. Ive lived in sonoma county for about 25 years and in my younger days have spent a great deal of time traveling and living in other countries. At Chimera I am ready to learn about creating, making and the new technologies that can help the creative process. Laser etching and cutting materials, and 3D printing objects in your own private space is really fascinating, excited to see what I can create with these tools.  
 
@@ -130,7 +130,7 @@ I have been a furniture refinisher/woodworker for over 20 years. As a young adul
 - <PuraVida230@gmail.com>
 
 
-## Sean Williamson
+# Sean Williamson
 
 "I'm interested in working on a project that has the most reach and impact for improving people's quality of life.
 
@@ -144,7 +144,7 @@ Entrepreneurship-wise, I love talking about anything that involves strategy and 
 - 707-738-2752
 
 
-## Jim Wheaton
+# Jim Wheaton
 
 ![](http://cl.ly/avWL/Screen%20Shot%202015-05-09%20at%208.51.49%20PM.png)
 
@@ -155,7 +155,7 @@ He has lived in Sebastopol for 13 years and is an active bass guitarist. He enjo
 - <harmonicsystems.net>
 - <jim@harmonicsystems.net>
 
-## Randy Hall
+# Randy Hall
 
 ![](http://cl.ly/avA1/Screen%20Shot%202015-05-09%20at%208.50.56%20PM.png)
 
@@ -172,7 +172,7 @@ When he grows up, Randy wants to be the ultimate Renaissance Man, moving freely 
 - <http://vomproductions.com/>
 
 
-## Thorn
+# Thorn
 
 Like to work with electronics, computers and website technology to help bring people together, to knowledge and eventually to wisdom.
 
@@ -181,14 +181,14 @@ Like to work with electronics, computers and website technology to help bring pe
 - <chimeracontact@thornzone.com>
 
 
-## Riley Mullen
+# Riley Mullen
 
 Riley Mullen is a young maker who is endlessly fascinated with electronic components, chemistry, physics, and engineering. He enjoys reading, tinkering, creating things with household stuff, and hanging out with other makers.
 
 **Interests:** electronics, kinetic sculpture, meeting creative people, Tinkering
 
 
-## John (jc) Comeau
+# John (jc) Comeau
 
 ![](http://cl.ly/avPL/Screen%20Shot%202015-05-09%20at%208.40.07%20PM.png)
 
