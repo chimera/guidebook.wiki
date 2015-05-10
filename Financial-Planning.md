@@ -10,6 +10,7 @@
 - Donation Process
 - Payroll?
 - Goal Setting (e.g. Donation amounts, new memberships, classes held)
+- Parts Store (consumables for members)
 
 ## Department Budgets
 
