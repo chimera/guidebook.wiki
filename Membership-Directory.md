@@ -1,6 +1,6 @@
 ### Ben Grace
 
-![](https://www.dropbox.com/s/uqu1yj6ngh73nov/Ben-Grace.jpg?dl=0)
+![](http://cl.ly/av8S/Screen%20Shot%202015-05-09%20at%208.34.31%20PM.png)
 
 I'm a UX designer for a distributed company by day and a fine artist by night. Father, husband, human. I'm interested in combining laser cutting into my art, quadcopters and playing with Raspberry Pi.
 
