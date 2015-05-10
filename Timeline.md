@@ -64,4 +64,3 @@ Ordered by importance
 - Website/Marketing
   - [ ] Fill out content on Squarespace Site
   - [ ] Replace current site with Squarespace
-  - 
