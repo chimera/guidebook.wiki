@@ -154,7 +154,7 @@ Jim has worked in the computer software world his whole life. Mostly he concentr
 
 He has lived in Sebastopol for 13 years and is an active bass guitarist. He enjoys fixing old instruments and finding new homes for them, as well as inventing gizmos and gadgets. He very happy to have found a group of smart, creative, and friendly folks who call themselves Chimera.
 
-- <harmonicsystems.net>
+- <http://harmonicsystems.net>
 - <jim@harmonicsystems.net>
 
 
