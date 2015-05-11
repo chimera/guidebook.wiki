@@ -3,7 +3,9 @@
 ## Week of May 11
 
 - [ ] Send newsletter campaign update (Dana)
-  - [ ] Add presale app
+  - Campaign update
+  - Jewelry class reward
+  - Welding class reward
 - [ ] Put Indiegogo campaign on website (Dana)
 - [ ] Schedule Shop planning/workday (Rebecca)
 - [ ] Launch and announce Presale app (Dana)
