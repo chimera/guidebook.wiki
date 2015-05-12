@@ -15,11 +15,7 @@
 
 
 # Projects / Areas
-- New website
-  - Transfer old content
-  - Link to signup and presale
-  - [ ] Fill out content on Squarespace Site
-  - [ ] Replace current site with Squarespace (migrate DNS)
+
 - Buildout
   - [ ] Find fencing for back lot (Rob?)
   - [ ] RFID checkin system
@@ -50,7 +46,13 @@
     - 4hr/wk => 50% membership
     - 8hr/wk => free membership
 
-### Operations
+
+## New Website
+
+Checkout the [[new website|New-Website]] wiki page.
+
+
+## Operations
 
 - [ ] Create membership welcome packet
   - Hours
