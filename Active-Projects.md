@@ -9,20 +9,8 @@
 
 # Projects / Areas
 
-- [ ] Form community partnerships
-  - [ ] SSU
-  - [ ] SRJC
-  - [ ] Analy High School (Casey)
-  - Who else?
-- [ ] [[Financial Planning|Financial-Planning]]
 - [ ] Membership search tool (Dana)
-
 - [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
-
-- [ ] Shop buildout
-  - Budget
-  - [ ] Mark out place for trailer in outside space
-  - [ ] Find someone to move trailer
 - [ ] Hire staff (how?)
   - [ ] Volunteer checklist
   - Volunteer staff:
@@ -35,15 +23,15 @@
 
 ## New Website
 
-Checkout the [[new website|New-Website]] wiki page.
+Visit the [[new website|New-Website]] wiki page.
 
 
 ## Buildout
 
-Check out the [[buildout|Buildout]] wiki page for information on our facility buildout.
+Visit the [[buildout|Buildout]] wiki page.
 
 
-## Operations
+## Marketing and Outreach
 
 - [ ] Create membership welcome packet
   - Hours
@@ -60,6 +48,17 @@ Check out the [[buildout|Buildout]] wiki page for information on our facility bu
   - Training
   - Pricing
   - Contact info (website, email, phone, etc)
+- [ ] Form community partnerships
+  - [ ] SSU
+  - [ ] SRJC
+  - [ ] Analy High School (Casey)
+  - Who else?
+
+
+## Financial Planning
+
+Visit the [[Financial Planning|Financial-Planning]] wiki page.
+
 
 ## IndieGoGo Campaign
 
@@ -68,14 +67,14 @@ Visit the [[IndieGoGo campaign|IndieGoGo-Campaign]] wiki page.
 
 ## Metal Shop
 
-Visit the Metal Shop's [[Active Task|Metal-Shop#active-tasks]] section.
+Visit the [[Metal Shop|Metal-Shop]] wiki page.
 
 
 ## Woodshop
 
-Visit the Wood Shop's [[Active Task|Wood-Shop#active-tasks]] section.
+Visit the [[Wood Shop|Wood-Shop]] wiki page.
 
 
 ## Jewelry Studio
 
-Visit the Jewelry Studio's [[Active Task|Jewelry-Studio#active-tasks]] section.
+Visit the [[Jewelry Studio|Jewelry-Studio]] wiki page.
