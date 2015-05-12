@@ -1,20 +1,14 @@
-# General Tasks
+## General Tasks
 
-## Week of May 11
-
-- [ ] Schedule Shop planning/workday (Rebecca)
+- [ ] Schedule BBQ potluck to form sub-teams (Rebecca)
+  - [ ] Schedule Shop planning/workday (Rebecca)
 - [ ] Launch and announce Presale app (Dana)
   - [ ] Post Presale app on website (Dana)
 - [ ] Set up security camera (Robert)
 
 
-
 # Projects / Areas
 
-- Buildout
-  - [ ] Find fencing for back lot (Rob?)
-  - [ ] RFID checkin system
-  - [ ] Build lockers
 - [ ] Form community partnerships
   - [ ] SSU
   - [ ] SRJC
@@ -22,9 +16,6 @@
   - Who else?
 - [ ] [[Financial Planning|Financial-Planning]]
 - [ ] Membership search tool (Dana)
-
-
-## Future
 
 - [ ] Google group for each team (jewelry, metalshop, etc), add volunteers to group
 
@@ -45,6 +36,11 @@
 ## New Website
 
 Checkout the [[new website|New-Website]] wiki page.
+
+
+## Buildout
+
+Check out the [[buildout|Buildout]] wiki page for information on our facility buildout.
 
 
 ## Operations
