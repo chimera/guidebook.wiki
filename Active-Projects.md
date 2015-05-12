@@ -6,7 +6,7 @@
 - [ ] Launch and announce Presale app (Dana)
   - [ ] Post Presale app on website (Dana)
 - [ ] Set up security camera (Robert)
-- [ ] Schedule BBQ potluck to form sub-teams (Rebecca)
+
 
 
 # Projects / Areas
