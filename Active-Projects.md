@@ -15,8 +15,6 @@
 
 
 # Projects / Areas
-
-- [[IndieGoGo campaign|IndieGoGo-Campaign]]
 - New website
   - Transfer old content
   - Link to signup and presale
@@ -70,12 +68,21 @@
   - Pricing
   - Contact info (website, email, phone, etc)
 
+## IndieGoGo Campaign
+
+Visit the [[IndieGoGo campaign|IndieGoGo-Campaign]] wiki page.
+
+
 ## Metal Shop
 
-Visit the Metal Shop's [[Active Task|Metal-Shop#active-tasks]] Section
+Visit the Metal Shop's [[Active Task|Metal-Shop#active-tasks]] section.
+
 
 ## Woodshop
 
+Visit the Wood Shop's [[Active Task|Wood-Shop#active-tasks]] section.
+
+
 ## Jewelry Studio
 
-Visit the Jewelry Studio's [[Active Task|Jewelry-Studio#active-tasks]] Section
+Visit the Jewelry Studio's [[Active Task|Jewelry-Studio#active-tasks]] section.
