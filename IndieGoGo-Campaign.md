@@ -5,10 +5,10 @@ Main contact: [Joe Szuecs](joe@chimeraarts.org)
 
 ## Mid-Campaign
 
-- [x] Send newsletter campaign update (Dana)
-  - [x] Campaign update
-  - [ ] Jewelry class reward
-  - [ ] Welding class reward
+- [x] ~~Send newsletter campaign update (Dana)~~
+  - [x] ~~Campaign update~~
+- [ ] Announce Jewelry class reward
+- [ ] AnnounceWelding class reward
 - [ ] Put Indiegogo campaign on website (Dana)
 - [ ] Create IndieGoGo handout for MakerFaire (Terry, Ben)
   - Ben to design
