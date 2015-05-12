@@ -5,16 +5,20 @@ Main contact: [Joe Szuecs](joe@chimeraarts.org)
 
 ## Mid-Campaign
 
-- [ ] [Terry, Ben]: Create IndieGoGo handout for MakerFaire
+- [x] Send newsletter campaign update (Dana)
+  - [x] Campaign update
+  - [ ] Jewelry class reward
+  - [ ] Welding class reward
+- [ ] Put Indiegogo campaign on website (Dana)
+- [ ] Create IndieGoGo handout for MakerFaire (Terry, Ben)
   - Ben to design
   - Half page, double sided color
   - Print 500-1000 depending on costs
   - Brief info about Chimera (similar to current handout)
   - Link to campaign
   - Brief list of rewards
-- [ ] [Dana] IndieGoGo link on website
 - Publicize
-  - [ ] Article in PD/Bohemian (see [draft article here](IndieGoGo-Press-Release-(DRAFT)))
+  - [ ] Article in PD/Bohemian (see [[draft article here|IndieGoGo-Press-Release-(DRAFT)]])
   - [ ] Campaign update email
 
 
