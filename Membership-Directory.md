@@ -1,4 +1,6 @@
-Below are just some of the awesome members you'll find at Chimera. Are you a member and want to be on this page? [[Contact us!|Contact]]
+Below are just some of the awesome members you'll find at Chimera. Are you a member and want to be on this page?
+
+[Fill out our profile form](https://docs.google.com/a/chimeraarts.org/forms/d/1PP_K-go0BkGHe9hJFWcDisXzrZNN6yZsbTBjxgs9MAU/viewform)
 
 # Ben Grace
 
