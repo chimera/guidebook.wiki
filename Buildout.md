@@ -6,7 +6,7 @@
 - [ ] Find out regulations for tanks, fire extinguishers, etc. 
 - [ ] Get our plans cleared with the city and all permits in place
 - [ ] Create a priority buildout supply shopping list
-- [ } Get the needed supply list from electrician
+- [ ] Get the needed supply list from electrician
 - [ ] Get wishlists from various sections
 - [ ] Create priority tool and supply shopping lists
 - [ ] Make inquiries for supply donations
