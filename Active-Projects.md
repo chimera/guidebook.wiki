@@ -1,6 +1,6 @@
 ## General Tasks
 
-- [ ] Schedule BBQ potluck to form sub-teams (Rebecca)
+- [x] Schedule BBQ potluck to form sub-teams (Rebecca)
   - [ ] Schedule Shop planning/workday (Rebecca)
 - [ ] Launch and announce Presale app (Dana)
   - [ ] Post Presale app on website (Dana)
