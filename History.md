@@ -1,8 +1,8 @@
 ## Founding & Early Days
 
-Chimera was founded in early 2012 by [Dana Woodman](/about/leadership/) and a small group of people who had a vision for Sonoma County and what it could become. We founded Chimera both as a space to create and a hub for the creative community in this area.
+Chimera was founded in early 2012 by [Dana Woodman](/about/leadership/) and a small group of people who had a vision for Sonoma County arts and what it could become. We founded Chimera both as a space to create and a hub for the creative community in this area.
 
-For the first few months of our history, we grew our community from a few friends to a group of over 800 people. *We quickly realized that Sonoma County and the North Bay was craving a space like Chimera*, so we set making the dream a reality.
+For the first few months of our history, we grew our community from a few friends to a group of over 800 people. *We quickly realized that Sonoma County and the North Bay were craving a space like Chimera*, so we set to work making the dream a reality.
 
 
 ## Ford Garage
@@ -18,10 +18,9 @@ Luckily our *landlord was a believer in our mission* and decided to undertake th
 
 We **opened for membership in December 2013** after getting our business license and insurance. 
 
-We're operating in our smaller, 700 sq.ft. mini-makerspace in the back lot of the Ford Garage until the main space is ready for us to move in.
+We operated in a smaller, 700 sq.ft. mini-makerspace in the back lot of the Ford Garage for over two years, until the main space was ready for us to move in.
 
-We're in the process of moving into a 3,000 sq.ft. space, check out [our IndieGoGo campaign](http://igg.me/at/Wb5hEWEcibQ/x/10503123) to help use fund the build out!
-
+In April 2016 we moved into our current 3,000 sq.ft. warehouse space, check out [our IndieGoGo campaign](http://igg.me/at/Wb5hEWEcibQ/x/10503123) to help use fund the build out! We are already filling up our calendar with all kinds of exciting classes and meetups!
 
 ## Tomorrow
 
